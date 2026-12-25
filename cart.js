@@ -12,3 +12,4 @@ function applyDiscount(amount, percent) {
 }
 
 module.exports = { total, count, applyDiscount };
+// All prices are in francs
