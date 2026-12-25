@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>My Shop</title>
+</head>
+<body>
+  <h1>My Shop</h1>
+  <p>Headphones: 9500 francs</p>
+  <button onclick="add()">Add to cart</button>
+  <p id="cart">Cart: 0</p>
+  <script>
+    let items = 0;
+    function add() {
+      items = items + 1;
+      document.getElementById("cart").textContent = "Cart: " + items;
+    }
+  </script>
+</body>
+</html>
