@@ -5,3 +5,4 @@ function canLogin(name, password) {
 }
 
 module.exports = { canLogin };
+// Practice data only
