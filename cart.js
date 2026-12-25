@@ -8,6 +8,9 @@ function count(prices) {
 }
 
 function applyDiscount(amount, percent) {
+  if (percent < 0 || percent > 100) {
+    throw new Error("The percent must be 0 to 100");
+  }
   return amount - amount * (percent / 100);
 }
 
