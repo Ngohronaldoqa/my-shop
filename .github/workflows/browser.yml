@@ -13,7 +13,7 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     strategy:
-      fail-fast: false
+      fail-fast: false # show the result of every browser
       matrix:
         browser: [chromium, firefox]
     steps:
